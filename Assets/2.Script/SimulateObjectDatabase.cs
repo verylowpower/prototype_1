@@ -10,13 +10,17 @@ public class SimulateObjectData
     public float objectForce;
     public float moveForce;
     public float crossSelectionArea;
+    public float areaTop;
+    public float areaFront;
+    public float areaRight;
+    public float centerOfPressureOffsetY;
     public float mass;
 }
 
 [Serializable]
 public class SimulateObjectDatabaseWrapper
 {
-    public List<SimulateObjectData> objects = new();
+    public List<SimulateObjectData> objects = new List<SimulateObjectData>();
 }
 
 /// <summary>
@@ -26,6 +30,12 @@ public static class SimulateObjectDatabase
 {
     private const string ResourcePath = "SimulateObjectDatabase";
     private static Dictionary<string, SimulateObjectData> _cache;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetCache()
+    {
+        _cache = null;
+    }
 
     public static bool TryGetData(string id, out SimulateObjectData data)
     {
