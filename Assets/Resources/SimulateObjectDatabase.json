@@ -6,15 +6,35 @@
       "objectForce": 14.715,
       "moveForce": 25.0,
       "crossSelectionArea": 0.06,
+      "areaTop": 0.08,
+      "areaFront": 0.06,
+      "areaRight": 0.06,
+      "centerOfPressureOffsetY": 0.02,
       "mass": 1.5
     },
     {
       "id": "Box",
       "objectCoefficient": 1.05,
       "objectForce": 0.0,
-      "moveForce": 15.0,
+      "moveForce": 0.0,
       "crossSelectionArea": 1.0,
+      "areaTop": 1.0,
+      "areaFront": 1.0,
+      "areaRight": 1.0,
+      "centerOfPressureOffsetY": 0.22,
       "mass": 5.0
+    },
+    {
+      "id": "HeavyCrate",
+      "objectCoefficient": 1.1,
+      "objectForce": 0.0,
+      "moveForce": 0.0,
+      "crossSelectionArea": 1.44,
+      "areaTop": 1.44,
+      "areaFront": 1.44,
+      "areaRight": 1.44,
+      "centerOfPressureOffsetY": 0.25,
+      "mass": 25.0
     }
   ]
 }
